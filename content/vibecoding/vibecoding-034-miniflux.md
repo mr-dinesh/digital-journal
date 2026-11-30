@@ -1,0 +1,29 @@
+---
+title: "Vibecoding 034 — My news feeds, now on my phone"
+date: 2026-11-30
+description: "I moved my 39 RSS feeds off a desktop app and onto a small server at home. My phone reads them over a private network."
+tags: ["vibecoding", "rss", "self-hosting", "miniflux", "tailscale", "android"]
+weight: -34
+---
+
+I read the news through RSS. It's been around since the late 1990s. Each site puts out a feed, a reader app collects the new posts, and I read them in order. No algorithm, no ads, no autoplay video. Mostly just text.
+
+Yes, it's a bit nerdy. Most people let an app decide what they see. I pick my own sources, and I run my own reader to do it. That's half the fun.
+
+My reader was NewsFlash, a desktop app. But my 39 feeds lived inside it, on one computer. My phone couldn't see them.
+
+## A small server at home
+
+So I set up Miniflux, a small feed server, on the machine at home. It checks my feeds and remembers what I've read. On the phone, the free Android app ReadYou syncs with it.
+
+It's reachable only through Tailscale, a private network that links my own devices. My phone can reach it from anywhere. Nobody else can.
+
+The machine has a power-saving mode that switches off some background services. I installed Miniflux so it keeps running anyway.
+
+## Moving the feeds
+
+I saved all 39 feeds from NewsFlash to one file, a standard format any reader can import. Then I deleted NewsFlash.
+
+Same feeds as before. They just live on my own machine now. If I go off ReadYou, I can point another app at the same server.
+
+*Part of the [100 Vibe Coding Projects](https://mrdee.in/vibecoding/) series.*
