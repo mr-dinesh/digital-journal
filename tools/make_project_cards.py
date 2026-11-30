@@ -53,6 +53,9 @@ PROJECTS = [
     ("wisdombot", "TheStoicWisdomBot",
      "Tell it what's bothering you. One real line from Marcus, Seneca or Epictetus, and one thing to do.",
      "#17212b", "#c9a24a"),
+    ("miniflux", "My news feeds",
+     "39 RSS feeds on a small server at home, read on my phone over a private network.",
+     "#131313", "#f5a33b"),
 ]
 
 
