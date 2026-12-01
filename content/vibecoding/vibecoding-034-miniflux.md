@@ -29,4 +29,12 @@ I saved all 39 feeds from NewsFlash to one file, a standard format any reader ca
 
 Same feeds as before. They just live on my own machine now. If I go off ReadYou, I can point another app at the same server.
 
+## The bumps
+
+The next morning, some feeds were empty on the phone. Naturally, the two security blogs I read most were among them, Schneier and Krebs. The server had their posts. The phone just never got them.
+
+Every post has a number. The app and the server wrote those numbers in different ways. The phone asked for post 476, and the server went looking for post 1142. It found nothing, so the phone showed nothing.
+
+The fix was one setting. ReadYou can talk to the server in more than one way, so I switched it to another one, called Fever. That took a few rounds of "try again, I'll check the log". Then every feed filled up.
+
 *Part of the [100 Vibe Coding Projects](https://mrdee.in/vibecoding/) series.*
