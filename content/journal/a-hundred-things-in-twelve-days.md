@@ -2,8 +2,9 @@
 title: "A Hundred Things in Twelve Days"
 date: 2026-12-02
 description: "Last December I made myself write a list of a hundred things. The first twenty were easy. The interesting ones started somewhere after sixty."
-tags: ["lists", "writing", "journal", "notes"]
+tags: ["lists", "writing", "journal"]
 images: ["og/hundred-things.png"]
+aliases: ["/notes/a-hundred-things-in-twelve-days/"]
 ---
 
 In August 2025 I wrote myself a note: *make more lists of 100s.* In December I finally did it. I started on the 10th at 9:42 in the morning and finished on the 22nd, just after ten at night. Twelve days, a hundred items, about four thousand words.
