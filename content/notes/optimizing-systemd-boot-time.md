@@ -20,6 +20,8 @@ Startup finished in 14.056s (firmware) + 5.690s (loader) + 7.929s (kernel) + 2mi
 
 The firmware and kernel numbers are fine — nothing to do there. Two minutes in userspace is the problem.
 
+<!--email_off-->
+
 ```
 systemd-analyze blame | head -20
 19.079s systemd-journal-flush.service
@@ -34,6 +36,8 @@ systemd-analyze blame | head -20
  3.688s podman-auto-update.service
  3.257s vncserver@1.service
 ```
+
+<!--email_on-->
 
 `systemd-analyze plot` renders this as a Gantt chart — each bar is a service, width proportional to its startup time. The long red bars tell the story at a glance.
 
@@ -87,12 +91,16 @@ The candidates to disable at boot, and why:
 
 **vncserver@1 (3s)** — VNC is useful when I'm accessing this machine remotely, but it doesn't need to be live on boot every time.
 
+<!--email_off-->
+
 ```bash
 sudo systemctl disable docker containerd
 sudo systemctl disable podman-restart podman-auto-update
 sudo systemctl disable vmware
 sudo systemctl disable vncserver@1.service
 ```
+
+<!--email_on-->
 
 The networking chain — `ifupdown2-pre` into `networking` — accounts for another 18 seconds. This machine runs both `ifupdown2` (legacy) and NetworkManager, which are partially redundant. That's a bigger cleanup than a one-liner, but worth returning to.
 
