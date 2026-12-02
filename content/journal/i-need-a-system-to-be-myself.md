@@ -77,7 +77,7 @@ Camus said we must imagine Sisyphus happy. In fairness to Sisyphus, his boulder 
 
 Still, each of these "failed" systems left something behind. The push-ups took me from six at a time to fifteen. Daily Lines left twenty-four lines, one of which I'd keep. Even the old blogs kept me in the habit of putting words down, which is partly how this one got written.
 
-The ones I actually finished had an end built in. Last December I wrote a [list of a hundred things](/journal/a-hundred-things-in-twelve-days/), and it ended because a hundred is where a hundred ends. My [idea list from March](/notes/what-happened-to-my-idea-list/) had nineteen items, not "ideas, ongoing". The ones that stopped were all open-ended: every day, from now on. That's a promise even the electricity board doesn't make.
+The ones I actually finished had an end built in. Last December I wrote a [list of a hundred things](/journal/a-hundred-things-in-twelve-days/), and it ended because a hundred is where a hundred ends. My [idea list from March](/journal/what-happened-to-my-idea-list/) had nineteen items, not "ideas, ongoing". The ones that stopped were all open-ended: every day, from now on. That's a promise even the electricity board doesn't make.
 
 So maybe that first line had it slightly wrong. Needing a system isn't the opposite of being yourself. It's more like scaffolding. You put it up to get some work done, and it's meant to come down. The trouble starts when you mistake the scaffolding for the building, and then feel bad when it comes down.
 

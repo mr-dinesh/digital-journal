@@ -2,8 +2,9 @@
 title: "What Happened to My Idea List"
 date: 2026-12-02
 description: "One Sunday night I wrote down nineteen ideas. Eight months later, five of them were real things on the internet. A record, for me."
-tags: ["ideas", "writing", "vibecoding", "notes"]
+tags: ["ideas", "writing", "vibecoding"]
 images: ["og/idea-list.png"]
+aliases: ["/notes/what-happened-to-my-idea-list/"]
 ---
 
 On a Sunday night in March, at 9:52 pm, I opened my journal and typed a heading: *vibecode ideas*. Then I wrote down nineteen of them, each with a little light bulb next to it.

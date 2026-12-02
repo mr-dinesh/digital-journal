@@ -51,7 +51,7 @@ Item 88 even suggests the essay you're reading: *What will I do with this list? 
 
 ## Did any of it happen?
 
-Some of it. Item 58 asks whether I should use AI tools to become more systematic. Item 59 asks whether I should make a bucket list of projects and "start with one, few, just to see". Three months later I wrote down nineteen project ideas one Sunday night, and [five of them got built](/notes/what-happened-to-my-idea-list/). The list of a hundred didn't build anything itself. It made the next, smaller list possible.
+Some of it. Item 58 asks whether I should use AI tools to become more systematic. Item 59 asks whether I should make a bucket list of projects and "start with one, few, just to see". Three months later I wrote down nineteen project ideas one Sunday night, and [five of them got built](/journal/what-happened-to-my-idea-list/). The list of a hundred didn't build anything itself. It made the next, smaller list possible.
 
 Plenty didn't happen. I am still not cooking. *War and Peace* is still on page whatever-it-was. The book in item 93 remains unwritten, though this paragraph is technically longer than it was.
 
