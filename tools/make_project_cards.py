@@ -56,6 +56,9 @@ PROJECTS = [
     ("miniflux", "My news feeds",
      "39 RSS feeds on a small server at home, read on my phone over a private network.",
      "#131313", "#f5a33b"),
+    ("vivo-day-job", "Spare phone, day job",
+     "An old vivo phone serves me one private page a day: Kagga, Wodehouse, xkcd and my news.",
+     "#1b1916", "#e0805f"),
 ]
 
 
