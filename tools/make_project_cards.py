@@ -59,6 +59,9 @@ PROJECTS = [
     ("vivo-day-job", "Spare phone, day job",
      "An old vivo phone serves me one private page a day: Kagga, Wodehouse, xkcd and my news.",
      "#1b1916", "#e0805f"),
+    ("vivo-voicemail", "Spare phone, PA",
+     "Voicemail with typed transcripts, a WhatsApp screener, and an inbox of While You Were Out slips.",
+     "#2b2622", "#ff9aa7"),
 ]
 
 
