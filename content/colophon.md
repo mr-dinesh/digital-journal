@@ -28,7 +28,7 @@ Images go in `static/images/`.
 
 Write locally → push to GitHub → Cloudflare Pages builds Hugo → site is live. Usually under a minute end to end.
 
-No CMS. No editor beyond VS Code. No tracking, no ads, no comment system. Visits are counted with [GoatCounter](https://www.goatcounter.com), which sets no cookies and stores no IP addresses (more on the [privacy page](/privacy/)).
+No CMS. No tracking, no ads, no comment system. Visits are counted with [GoatCounter](https://www.goatcounter.com), which sets no cookies and stores no IP addresses (more on the [privacy page](/privacy/)).
 
 ## Typography & design
 
