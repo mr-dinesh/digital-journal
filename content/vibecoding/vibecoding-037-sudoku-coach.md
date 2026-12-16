@@ -4,6 +4,7 @@ date: 2026-12-16
 description: "I built a Sudoku game that teaches. Ask for a hint and it tells you where to look, why it works, and only then fills the square. The AI checked every hint against the real answer."
 tags: ["vibecoding", "sudoku", "game", "learning", "javascript"]
 weight: -37
+images: ["og/sudoku-coach.png"]
 ---
 
 Most Sudoku apps have a hint button. You press it, a number appears, and you are none the wiser. I wanted one that behaves like a patient uncle at the dining table: "Look at this box. Why can't a 7 go anywhere else?"
