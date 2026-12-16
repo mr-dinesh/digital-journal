@@ -3,6 +3,7 @@ title: "A Fake Key That Texts Me When Someone Steals It"
 date: 2026-12-16
 description: "A decoy password file with a silent alarm attached, and the small bit of plumbing that sends the alert to my phone."
 tags: ["security", "canary", "telegram", "notes"]
+images: ["og/fake-key-real-alarm.png"]
 ---
 
 Most break-ins are not noticed for weeks. The thief does not knock, and nothing on your screen changes. You find out later, if at all.
