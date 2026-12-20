@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <script src="theme.js?v=1"></script>
-<link rel="stylesheet" href="weather.css?v=1">
+<link rel="stylesheet" href="weather.css?v=2">
 </head>
 <body>
 <div class="wrap">
@@ -52,6 +52,12 @@
     </details>
   </nav>
 
+  <section class="card mine" id="mine" aria-labelledby="mine-h" hidden>
+    <h2 id="mine-h">My street, right now</h2>
+    <div class="mine-row" id="mine-body"></div>
+    <div class="mine-meta" id="mine-meta"></div>
+  </section>
+
   <div class="status" id="status">Loading 45 years of Bangalore weather…</div>
 
   <div class="layout" id="layout" hidden>
@@ -76,9 +82,11 @@
       <a href="https://weather.karthiks.co/">weather.karthiks.co</a>
       (<a href="https://github.com/skthewimp/bangalore-weather">source, MIT</a>). This page re-reads that file every few hours.</p>
     <p><b>Normal</b> is the median high or low for that calendar date over 1981 to now, the same definition as the upstream chart. <b>Record</b> is the highest high or lowest low for that date in any other year. A <b>hot day</b> beats the 90th percentile of highs for dates within a week either side. A <b>rainy day</b> has at least 2.5 mm (the IMD definition). Normal rain is the mean for that date, smoothed over ±7 days.</p>
+    <p>The “my street” card is a sensor on a Raspberry Pi at home, posting every few minutes. It disappears if the reading is over an hour old.</p>
     <p><a href="/">mrdee.in</a></p>
   </footer>
 </div>
 <script src="weather.js?v=1"></script>
+<script src="mine.js?v=1"></script>
 </body>
 </html>

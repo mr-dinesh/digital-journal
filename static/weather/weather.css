@@ -205,3 +205,8 @@ th { position: sticky; top: 0; background: var(--card); color: var(--muted); fon
 footer { font-size: 13px; color: var(--muted); margin-top: 8px; }
 footer p { margin: 6px 0; max-width: 80ch; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* "My street" card (home sensor) */
+.mine-row { display: flex; flex-wrap: wrap; gap: 8px 36px; margin: 6px 0 4px; }
+.mine-label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: 4px; }
+.mine-meta { font-size: 13px; color: var(--muted); margin-top: 6px; }
