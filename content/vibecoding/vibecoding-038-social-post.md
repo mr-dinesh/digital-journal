@@ -13,17 +13,17 @@ Now I type one line, hit Enter, and the picture lands on Mastodon, Bluesky and T
 
 There was meant to be a fourth stop. Elon's site wanted money upfront before it would do anything else, so it stays off the list.
 
-Why Calvin? His snarky views feel personal, yet they make me do a double-take on my own view of the world. Dry, deadpan, and nobody blinks.
+Why Calvin? His complaints sound suspiciously like mine, and then I catch myself taking his side against me.
 
 > "It's a magical world, Hobbes, ol' buddy... Let's go exploring!"
 > — Calvin, in Bill Watterson's last *Calvin and Hobbes* strip
 
-Thank you, Mr. Watterson, for the best company a comic page ever kept.
+Thank you, Mr. Watterson. I still haven't recovered from that last strip.
 
 ## Update — December 2026
 
-Typing one line a day turned out to be one line too many. The comics now sit in a queue with dates on them, and GitHub's free scheduler posts each one in the morning, whether or not my computer is awake. On day one the scheduler itself wasn't, so there is now a second alarm clock.
+Even one line a day turned out to be a commitment. So the comics now wait in a queue, each with its date, and GitHub's free scheduler sends them out in the morning while I attend to other things. On its very first day it overslept, so it now has a second alarm, like the rest of us.
 
-Kal and Bodhi also have a house of their own: [toons.mrdee.in](https://toons.mrdee.in). It is a fig tree at night that grows a leaf for each strip, with the latest one up front. Tomorrow's strips stay hidden until tomorrow, so no peeking.
+Kal and Bodhi have also moved into their own place, [toons.mrdee.in](https://toons.mrdee.in). It's a fig tree at night, one leaf per strip. Tomorrow's stays hidden till tomorrow. Please don't shake the tree.
 
 **Find the pictures:** [toons.mrdee.in](https://toons.mrdee.in) · [Bluesky](https://bsky.app/profile/ishm0.bsky.social) · [Mastodon](https://infosec.exchange/@mrd) · [Tumblr](https://h1r0protagonist.tumblr.com)
