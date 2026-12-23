@@ -26,6 +26,4 @@ Typing one line a day turned out to be one line too many. The comics now sit in 
 
 Kal and Bodhi also have a house of their own: [toons.mrdee.in](https://toons.mrdee.in). It is a fig tree at night that grows a leaf for each strip, with the latest one up front. Tomorrow's strips stay hidden until tomorrow, so no peeking.
 
-The bump, naturally, was a password. I pasted a blank one, with great confidence, and then wondered why nothing worked.
-
 **Find the pictures:** [toons.mrdee.in](https://toons.mrdee.in) · [Bluesky](https://bsky.app/profile/ishm0.bsky.social) · [Mastodon](https://infosec.exchange/@mrd) · [Tumblr](https://h1r0protagonist.tumblr.com)
