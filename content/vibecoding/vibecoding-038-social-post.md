@@ -15,7 +15,8 @@ Elon's site was to be the fourth. It asked for money first. We have not spoken s
 
 Why Calvin? He complains about things I also complain about. Hearing it from a six-year-old, I'm less sure of my case.
 
-> "It's a magical world, Hobbes, ol' buddy... Let's go exploring!"
+> It's a magical world, Hobbes, ol' buddy... Let's go exploring!
+>
 > — Calvin, in Bill Watterson's last *Calvin and Hobbes* strip
 
 Thank you, Mr. Watterson.
