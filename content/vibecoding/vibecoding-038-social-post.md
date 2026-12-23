@@ -7,23 +7,23 @@ weight: -38
 images: ["og/social-post.png"]
 ---
 
-I can't draw, but my imagination makes up for it (kinda). So each day there's a picture to share, and sharing it by hand on three sites was getting silly. Log in, upload, type the caption, repeat. Calvin would have built a Duplicator. I wrote a script.
+I can't draw. I have the ideas, though, so most days there is a picture to share. Sharing it meant three sites, three logins and the same caption typed three times. I got bored by the second.
 
-Now I type one line, hit Enter, and the picture lands on Mastodon, Bluesky and Tumblr. First through the door was Kal and Bodhi, captioned "Music and Religion are analogous".
+So I had a script written. I type one line and the picture goes to Mastodon, Bluesky and Tumblr. The first one out was Kal and Bodhi, saying that music and religion are analogous. Start small, I thought.
 
-There was meant to be a fourth stop. Elon's site wanted money upfront before it would do anything else, so it stays off the list.
+Elon's site was to be the fourth. It asked for money first. We have not spoken since.
 
-Why Calvin? His complaints sound suspiciously like mine, and then I catch myself taking his side against me.
+Why Calvin? He complains about things I also complain about. Hearing it from a six-year-old, I'm less sure of my case.
 
 > "It's a magical world, Hobbes, ol' buddy... Let's go exploring!"
 > — Calvin, in Bill Watterson's last *Calvin and Hobbes* strip
 
-Thank you, Mr. Watterson. I still haven't recovered from that last strip.
+Thank you, Mr. Watterson.
 
 ## Update — December 2026
 
-Even one line a day turned out to be a commitment. So the comics now wait in a queue, each with its date, and GitHub's free scheduler sends them out in the morning while I attend to other things. On its very first day it overslept, so it now has a second alarm, like the rest of us.
+One line a day also turned out to be work. Now the comics wait in a queue with dates on them, and GitHub posts one each morning for free. It overslept on the first day, so there is a second alarm.
 
-Kal and Bodhi have also moved into their own place, [toons.mrdee.in](https://toons.mrdee.in). It's a fig tree at night, one leaf per strip. Tomorrow's stays hidden till tomorrow. Please don't shake the tree.
+Kal and Bodhi have their own place now, [toons.mrdee.in](https://toons.mrdee.in): a fig tree at night, one leaf for each strip. Future leaves stay hidden. No peeking.
 
 **Find the pictures:** [toons.mrdee.in](https://toons.mrdee.in) · [Bluesky](https://bsky.app/profile/ishm0.bsky.social) · [Mastodon](https://infosec.exchange/@mrd) · [Tumblr](https://h1r0protagonist.tumblr.com)
