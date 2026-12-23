@@ -20,4 +20,12 @@ Why Calvin? His snarky views feel personal, yet they make me do a double-take on
 
 Thank you, Mr. Watterson, for the best company a comic page ever kept.
 
-**Find the pictures:** [Bluesky](https://bsky.app/profile/ishm0.bsky.social) · [Mastodon](https://infosec.exchange/@mrd) · [Tumblr](https://h1r0protagonist.tumblr.com)
+## Update — December 2026
+
+Typing one line a day turned out to be one line too many. The comics now sit in a queue with dates on them, and GitHub's free scheduler posts each one in the morning, whether or not my computer is awake. On day one the scheduler itself wasn't, so there is now a second alarm clock.
+
+Kal and Bodhi also have a house of their own: [toons.mrdee.in](https://toons.mrdee.in). It is a fig tree at night that grows a leaf for each strip, with the latest one up front. Tomorrow's strips stay hidden until tomorrow, so no peeking.
+
+The bump, naturally, was a password. I pasted a blank one, with great confidence, and then wondered why nothing worked.
+
+**Find the pictures:** [toons.mrdee.in](https://toons.mrdee.in) · [Bluesky](https://bsky.app/profile/ishm0.bsky.social) · [Mastodon](https://infosec.exchange/@mrd) · [Tumblr](https://h1r0protagonist.tumblr.com)
