@@ -102,6 +102,11 @@ disableHugoGeneratorInject = true
     weight = 6
 
   [[menu.main]]
+    name = "Toons"
+    url = "https://toons.mrdee.in/"
+    weight = 7
+
+  [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 7
+    weight = 8
