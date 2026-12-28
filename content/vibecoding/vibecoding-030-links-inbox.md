@@ -7,6 +7,8 @@ weight: -30
 images: ["og/links-inbox.png"]
 ---
 
+> **Update, December 2026:** I've retired this. I already save links in Raindrop, so I didn't need a second place for them. The pages it published are still up.
+
 I find a lot of good things on the web, and I lose most of them. They end up in a WhatsApp chat with myself, or in forty open tabs, or in a "read later" app I never open again. Read later, it turns out, means read never.
 
 I wanted a public log instead. One page a day, a list of links, and a line on why each one is worth your time.
