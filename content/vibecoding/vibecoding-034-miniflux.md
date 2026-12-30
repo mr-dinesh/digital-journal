@@ -37,4 +37,14 @@ Every post has a number. The app and the server wrote those numbers in different
 
 The fix was one setting. ReadYou can talk to the server in more than one way, so I switched it to another one, called Fever. That took a few rounds of "try again, I'll check the log". Then every feed filled up.
 
+## Update, 30 December
+
+I've switched Miniflux off. It lasted exactly one month. There was no farewell function.
+
+It did what I asked. The feeds came in and my phone showed them. I just wasn't reading most of them. Over a third of what I did read came from two blogs, Terence Eden's and Derek Sivers'.
+
+Today I sat down to prune the list and got it to 29 feeds. Then I asked myself what I was getting out of it. Not much, and nothing creative. I'd spent more effort looking after the reader than reading.
+
+The feeds are saved, so I can bring it back if I miss it. So far it's been a few minutes, and I'm managing.
+
 *Part of the [100 Vibe Coding Projects](https://mrdee.in/vibecoding/) series.*
